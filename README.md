@@ -113,6 +113,8 @@ pnpm web wrangler:dev
 pnpm web wrangler:deploy
 ```
 
+Cloudflare Pages 的公众号图床配置见 [Pages Function 部署说明](./docs/examples/wechat-openapi-worker/README.md#cloudflare-pages-公众号图床)。
+
 ## 私有化部署
 
 ### 方式一：npm cli
